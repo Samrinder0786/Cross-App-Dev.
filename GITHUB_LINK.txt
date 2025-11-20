@@ -1,4 +1,4 @@
-Repository URL: [your-github-repo-url]
+Repository URL: https://github.com/Samrinder0786/Cross-App-Dev./tree/lab7
 Student Name: Samrinder Singh
 Student ID: N01725645
 Lab: CPAN 213 - Lab 7
