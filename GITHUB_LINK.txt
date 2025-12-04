@@ -1,0 +1,11 @@
+Repository URL: 
+Student Name: Samrinder Singh
+Student ID: N01725645
+Lab: CPAN 213 - Lab 8
+Date: November 12, 2025
+Navigation Features Implemented:
+- Stack Navigator with 3 screens (Home, Details, Profile)
+- Tab Navigator with 3 tabs
+- Parameter passing between screens
+- Custom header styling
+- Navigation actions (navigate, goBack, setParams)
